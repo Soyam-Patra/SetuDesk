@@ -1,0 +1,99 @@
+{
+  "buildPath": "code",
+  "detector": {
+    "ignoreRules": [],
+    "ignoreFiles": [],
+    "ignoreValues": [
+      {
+        "rule": "cramped-padding",
+        "value": "*",
+        "files": [
+          "brag-output/work/scene.html"
+        ],
+        "createdAt": "2026-12-12T16:26:50.660Z",
+        "reason": "Video frame wrapper ui-frame houses a full-bleed header and inner viewport on 1920x1080 canvas"
+      },
+      {
+        "rule": "oversized-h1",
+        "value": "*",
+        "files": [
+          "brag-output/work/scene.html"
+        ],
+        "createdAt": "2026-12-12T16:26:50.816Z",
+        "reason": "1080p video hook slide headline sized for 1920x1080 video legibility"
+      },
+      {
+        "rule": "nested-cards",
+        "value": "*",
+        "files": [
+          "brag-output/work/scene.html"
+        ],
+        "createdAt": "2026-12-12T16:26:50.957Z",
+        "reason": "1080p browser mockup frame wraps SetuDesk passbook UI sheets for launch video"
+      },
+      {
+        "rule": "cream-palette",
+        "value": "*",
+        "files": [
+          "brag-output/work/scene.html"
+        ],
+        "createdAt": "2026-12-12T16:26:51.109Z",
+        "reason": "Uses user-approved Post Passbook rag paper ground (#f6f1e6) from DESIGN.md"
+      },
+      {
+        "rule": "dark-glow",
+        "value": "*",
+        "files": [
+          "brag-output/work/scene.html"
+        ],
+        "createdAt": "2026-12-12T16:26:51.267Z",
+        "reason": "False positive: paper drop shadow uses ink-carbon #1b365d on light rag ground"
+      },
+      {
+        "rule": "cramped-padding",
+        "value": "*",
+        "files": [
+          "brag-output-2026-12-12-220046/work/scene.html"
+        ],
+        "createdAt": "2026-12-12T16:32:40.734Z",
+        "reason": "Video frame wrapper ui-frame houses header and inner viewport on 1920x1080 canvas"
+      },
+      {
+        "rule": "oversized-h1",
+        "value": "*",
+        "files": [
+          "brag-output-2026-12-12-220046/work/scene.html"
+        ],
+        "createdAt": "2026-12-12T16:32:40.868Z",
+        "reason": "1080p video hook slide headline sized for 1920x1080 video legibility"
+      },
+      {
+        "rule": "nested-cards",
+        "value": "*",
+        "files": [
+          "brag-output-2026-12-12-220046/work/scene.html"
+        ],
+        "createdAt": "2026-12-12T16:32:40.991Z",
+        "reason": "1080p browser mockup frame wraps SetuDesk passbook UI sheets for launch video"
+      },
+      {
+        "rule": "cream-palette",
+        "value": "*",
+        "files": [
+          "brag-output-2026-12-12-220046/work/scene.html"
+        ],
+        "createdAt": "2026-12-12T16:32:41.140Z",
+        "reason": "Uses user-approved Post Passbook rag paper ground (#f6f1e6) from DESIGN.md"
+      },
+      {
+        "rule": "dark-glow",
+        "value": "*",
+        "files": [
+          "brag-output-2026-12-12-220046/work/scene.html"
+        ],
+        "createdAt": "2026-12-12T16:32:41.297Z",
+        "reason": "False positive: paper drop shadow uses ink-carbon #1b365d on light rag ground"
+      }
+    ]
+  }
+}

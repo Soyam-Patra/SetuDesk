@@ -1,0 +1,11 @@
+{
+  "/api/status/route": "app/api/status/route.js",
+  "/api/intake/route": "app/api/intake/route.js",
+  "/api/consent/route": "app/api/consent/route.js",
+  "/api/failures/route": "app/api/failures/route.js",
+  "/api/officer/route": "app/api/officer/route.js",
+  "/citizen/page": "app/citizen/page.js",
+  "/assisted/page": "app/assisted/page.js",
+  "/page": "app/page.js",
+  "/officer/page": "app/officer/page.js"
+}

@@ -1,0 +1,216 @@
+{
+  "title": "Pick a look for SetuDesk",
+  "question": "The roll assigned District Gazette (with raises from the challengers). Keep it, pick an alternate, take the category standard, or ask for three more.",
+  "options": [
+    {
+      "id": "assigned",
+      "kind": "assigned",
+      "label": "District Gazette",
+      "kicker": "THE ROLL",
+      "lineage": "Indian district gazettes and public administrative registers",
+      "thesis": "Like an official district register printed on crisp cotton paper, where consent stamps and live status read at a glance.",
+      "palette": [
+        "#f5f1e8",
+        "#13263a",
+        "#1e6b52",
+        "#c24124"
+      ],
+      "materials": [
+        "warm rag paper",
+        "ink ruling",
+        "vermilion official seal"
+      ],
+      "viewport": "Full-bleed civic masthead with a three-mode live dispatch ledger directly in the first viewport.",
+      "risk": "Can feel overly archival if spacing and interactive controls lack immediate modern contrast.",
+      "raised": [
+        {
+          "from": "posters-covers-sleeves-pulp-rack",
+          "raise": "Every entry commits to a strict three-tier visual rank: channel, live proof, and single primary action."
+        },
+        {
+          "from": "textiles-weave-drape-fashion-memory-quilt-atlas",
+          "raise": "Each citizen record preserves named provenance (person, block, language, consent state) rather than anonymous ticket rows."
+        },
+        {
+          "from": "reefs-bioluminescent-nocturnal-plankton-wake-stars",
+          "raise": "Every state transition leaves a visible, traceable path from citizen intake to registry check to officer sign-off."
+        },
+        {
+          "from": "cyworld-minihompy-room",
+          "raise": "Citizen status reads as personally owned with an immediate STOP withdrawal control."
+        }
+      ],
+      "html": ".impeccable/mocks/decision/assigned.html",
+      "comp": ".impeccable/mocks/decision/assigned.webp"
+    },
+    {
+      "id": "model-pick",
+      "kind": "pick",
+      "label": "Post Passbook",
+      "kicker": "IMPECCABLE’S PICK",
+      "lineage": "India Post savings passbooks and stamped counter receipts",
+      "thesis": "Like a familiar neighborhood post-office passbook with stamped verification columns and tear-off receipt stubs.",
+      "palette": [
+        "#f7f2e7",
+        "#1b365d",
+        "#b83a24",
+        "#216e4e"
+      ],
+      "materials": [
+        "passbook cream stock",
+        "carbon blue ruling",
+        "rubber-stamp vermilion"
+      ],
+      "viewport": "Two-column passbook ledger pairing a live citizen intake slip with stamped department entries.",
+      "risk": "Familiar postal-stationery direction that many Bharat civic builds gravitate toward.",
+      "html": ".impeccable/mocks/decision/model-pick.html",
+      "comp": ".impeccable/mocks/decision/model-pick.webp"
+    },
+    {
+      "id": "challenger-cutting-bench",
+      "kind": "challenger",
+      "catalogId": "operate-a-cutting-bench-select-rail",
+      "label": "Select Rail",
+      "verdict": "competitive",
+      "lineage": "Editorial film cutting bench select rail",
+      "thesis": "A bright grain-orange strip where every grievance steps along a numbered rail and paused approvals sit flagged below.",
+      "palette": [
+        "#0c0d0f",
+        "#f26422",
+        "#ffffff",
+        "#1f242c"
+      ],
+      "materials": [
+        "perforated strip",
+        "signal orange field",
+        "punched white frames"
+      ],
+      "viewport": "Fixed-height perforated workflow rail stepping across Citizen, Consent, Offline Sync, and Officer Approval.",
+      "case": "Sharp operational state clarity for paused approvals and queued offline items; narrower on rural citizen warmth.",
+      "risk": "Heavy black-and-orange contrast can feel intense under bright rural kiosk glare.",
+      "html": ".impeccable/mocks/decision/challenger-cutting-bench.html",
+      "comp": ".impeccable/mocks/decision/challenger-cutting-bench.webp",
+      "hero": "https://impeccable.style/worlds/cards/operate-a-cutting-bench-select-rail-hero.webp"
+    },
+    {
+      "id": "challenger-orienteering",
+      "kind": "challenger",
+      "catalogId": "notation-diagram-systems-orienteering-map",
+      "label": "Route Legend",
+      "verdict": "competitive",
+      "lineage": "Orienteering control map and ranked symbol legend",
+      "thesis": "Crisp white ground crossed by numbered verification checkpoints and a ranked legend table for department routing.",
+      "palette": [
+        "#ffffff",
+        "#6b21a8",
+        "#65822a",
+        "#8c5828"
+      ],
+      "materials": [
+        "contour ink lines",
+        "coded control circles",
+        "legend table"
+      ],
+      "viewport": "Numbered checkpoint route linking Citizen Intake, Consent Gate, Registry API, and Officer Sign-off.",
+      "case": "Strong visual clarity for multi-step routing and failure detours; outdoor-sport palette feels less civic.",
+      "risk": "Can read like a logistics map rather than a citizen-facing welfare service.",
+      "html": ".impeccable/mocks/decision/challenger-orienteering.html",
+      "comp": ".impeccable/mocks/decision/challenger-orienteering.webp",
+      "hero": "https://impeccable.style/worlds/cards/notation-diagram-systems-orienteering-map-hero.webp"
+    },
+    {
+      "id": "challenger-pulp",
+      "kind": "challenger",
+      "catalogId": "posters-covers-sleeves-pulp-rack",
+      "label": "Pulp Rack",
+      "verdict": "declined",
+      "lineage": "Drugstore pulp paperback racks",
+      "thesis": "Lurid painted covers jostling in three-tier breathless headlines.",
+      "palette": ["#111c33", "#f5d64c", "#d62828", "#f3ead8"],
+      "materials": ["pulp stock", "painted cover"],
+      "viewport": "Wire rack of paperback spines.",
+      "case": "Clashes sharply with citizen trust and grievance dignity.",
+      "kept": "Strict three-tier visual hierarchy on every entry.",
+      "risk": "Lurid sensationalism undermines civic trust.",
+      "hero": "https://impeccable.style/worlds/cards/posters-covers-sleeves-pulp-rack-hero.webp"
+    },
+    {
+      "id": "challenger-quilt",
+      "kind": "challenger",
+      "catalogId": "textiles-weave-drape-fashion-memory-quilt-atlas",
+      "label": "Memory Quilt",
+      "verdict": "declined",
+      "lineage": "Hand-pieced domestic memory quilts",
+      "thesis": "Worn fabric blocks stitched together with handwritten domestic captions.",
+      "palette": ["#6e88a1", "#f4efe6", "#b83a24", "#3d2c22"],
+      "materials": ["chambray cloth", "stitch rules"],
+      "viewport": "Patchwork grid of fabric blocks.",
+      "case": "Too domestic and soft for high-accountability officer approvals and audit logs.",
+      "kept": "Human provenance and respectful citizen naming.",
+      "risk": "Blurs institutional clarity.",
+      "hero": "https://impeccable.style/worlds/cards/textiles-weave-drape-fashion-memory-quilt-atlas-hero.webp"
+    },
+    {
+      "id": "challenger-plankton",
+      "kind": "challenger",
+      "catalogId": "reefs-bioluminescent-nocturnal-plankton-wake-stars",
+      "label": "Night Wake",
+      "verdict": "declined",
+      "lineage": "Bioluminescent nocturnal plankton trails",
+      "thesis": "Black night sea with glowing blue pointer trails.",
+      "palette": ["#04070d", "#2596ff", "#7de2ff"],
+      "materials": ["dark void", "luminous trails"],
+      "viewport": "Dark canvas with glowing wake traces.",
+      "case": "Poor daylight readability in rural CSCs and reads as decorative AI neon.",
+      "kept": "Visible trail showing where every grievance request currently sits.",
+      "risk": "Illegible in bright outdoor/kiosk light.",
+      "hero": "https://impeccable.style/worlds/cards/reefs-bioluminescent-nocturnal-plankton-wake-stars-hero.webp"
+    },
+    {
+      "id": "challenger-minihompy",
+      "kind": "challenger",
+      "catalogId": "cyworld-minihompy-room",
+      "label": "Isometric Room",
+      "verdict": "declined",
+      "lineage": "Pastel isometric rooms and guestbooks",
+      "thesis": "Pastel miniature room with acorn economy and sticker furniture.",
+      "palette": ["#fdf6f0", "#8ecae6", "#ffb703", "#5c677d"],
+      "materials": ["pastel tile", "pixel stickers"],
+      "viewport": "Isometric furnished room.",
+      "case": "Playful hobby economy trivializes real livelihood and ration grievances.",
+      "kept": "Sense of personal ownership over ticket status and consent.",
+      "risk": "Feels toy-like for public welfare.",
+      "hero": "https://impeccable.style/worlds/cards/cyworld-minihompy-room-hero.webp"
+    }
+  ],
+  "reroll": {
+    "registers": [
+      "safer",
+      "bolder"
+    ]
+  },
+  "buildPath": {
+    "value": "code",
+    "toggle": true
+  },
+  "canon": true,
+  "canonCard": {
+    "kind": "canon",
+    "label": "The usual",
+    "thesis": "Clean white-and-navy modern civic portal, executed with crisp restraint.",
+    "palette": [
+      "#ffffff",
+      "#0f2942",
+      "#d97706"
+    ],
+    "materials": [
+      "clean surface",
+      "structured grid"
+    ],
+    "viewport": "Standard three-track civic portal with elevated typography and clarity.",
+    "risk": "Looks similar to well-crafted modern SaaS gov-tech portals.",
+    "html": ".impeccable/mocks/decision/canon.html",
+    "comp": ".impeccable/mocks/decision/canon.webp"
+  },
+  "steer": true
+}

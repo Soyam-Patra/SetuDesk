@@ -1,0 +1,419 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<title>SetuDesk 20s Launch Video</title>
+<link rel="stylesheet" href="./compiled.css" />
+<style>
+  * { transition: none !important; animation: none !important; }
+  html, body {
+    width: 1920px; height: 1080px; overflow: hidden; margin: 0; padding: 0;
+    background: #f6f1e6;
+  }
+  .stage { position: relative; width: 1920px; height: 1080px; overflow: hidden; background: #f6f1e6; }
+  .scene { position: absolute; inset: 0; display: none; }
+  .scene.active { display: flex; }
+  .dip-curtain { position: absolute; inset: 0; background: #f6f1e6; pointer-events: none; opacity: 0; z-index: 40; }
+  .cursor-pointer-svg {
+    position: absolute; z-index: 35; pointer-events: none; transform-origin: 4px 2px;
+    filter: drop-shadow(0 6px 10px rgba(27, 54, 93, 0.25)); display: none;
+  }
+  .ui-frame {
+    width: 1280px; background: #f6f1e6; border: 2px solid #1b365d; border-radius: 12px;
+    overflow: hidden; box-shadow: 0 18px 48px rgba(27, 54, 93, 0.14); transform-origin: center center;
+  }
+</style>
+</head>
+<body>
+<div class="stage">
+
+  <!-- SCENE 1: PUNCHY HOOK (0.0s - 2.5s) -->
+  <section id="scene-1" class="scene flex-col items-center justify-center px-24 text-center">
+    <div id="s1-card" class="passbook-sheet max-w-5xl rounded-xl px-20 py-16">
+      <div class="mb-6 flex items-center justify-center gap-3.5">
+        <svg width="52" height="52" viewBox="0 0 36 36" fill="none">
+          <rect x="2" y="3" width="32" height="30" rx="3" fill="#fffdf8" stroke="#1b365d" stroke-width="2" />
+          <line x1="18" y1="5" x2="18" y2="31" stroke="#1b365d" stroke-width="1.5" stroke-dasharray="2.5 2.5" />
+          <line x1="6" y1="12" x2="15" y2="12" stroke="#1b365d" stroke-width="1.75" />
+          <line x1="6" y1="18" x2="14" y2="18" stroke="#1b365d" stroke-width="1.5" />
+          <circle cx="25" cy="18" r="4.5" stroke="#b83a24" stroke-width="1.75" />
+          <path d="M23.2 18L24.5 19.3L27 16.8" stroke="#1f6b4e" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" />
+        </svg>
+        <span class="font-display text-4xl font-bold text-[#1b365d]">SetuDesk</span>
+      </div>
+      <h1 class="font-display text-7xl font-bold leading-[1.1] tracking-tight text-[#1b365d]">
+        2G drops shouldn&rsquo;t cost 3 days of wages.
+      </h1>
+      <div id="s1-stamp" class="mt-9 inline-block rounded border-2 border-[#b83a24] bg-[#fcedea] px-6 py-2.5 font-mono-code text-lg font-bold tracking-wider text-[#b83a24]">
+        NO PDF SCANS · CONSENT FIRST
+      </div>
+    </div>
+  </section>
+
+  <!-- SCENE 2: HOME ENTRY (2.5s - 6.0s) -->
+  <section id="scene-2" class="scene items-center justify-center">
+    <div class="ui-frame" style="transform: scale(1.18);">
+      <header class="border-b-2 border-[#1b365d] bg-[#b83a24] px-8 py-4 text-[#fffdf8]">
+        <div class="mx-auto flex max-w-5xl items-center justify-between">
+          <div class="flex items-center gap-3">
+            <svg width="30" height="30" viewBox="0 0 36 36" fill="none"><rect x="2" y="3" width="32" height="30" rx="3" fill="#fffdf8" stroke="#1b365d" stroke-width="2" /><line x1="18" y1="5" x2="18" y2="31" stroke="#1b365d" stroke-width="1.5" stroke-dasharray="2.5 2.5" /><circle cx="25" cy="18" r="4.5" stroke="#b83a24" stroke-width="1.75" /><path d="M23.2 18L24.5 19.3L27 16.8" stroke="#1f6b4e" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" /></svg>
+            <span class="font-display text-xl font-bold">SetuDesk</span>
+          </div>
+          <nav class="flex items-center gap-2 text-sm font-semibold">
+            <span class="rounded-md bg-[#fffdf8] px-3 py-1.5 text-[#1b365d]">Home</span>
+            <span class="px-3 py-1.5 text-[#fff4dc]">File Grievance</span>
+            <span class="px-3 py-1.5 text-[#fff4dc]">CSC Kiosk</span>
+          </nav>
+        </div>
+      </header>
+      <div class="px-8 py-12">
+        <div class="mx-auto max-w-2xl">
+          <div class="passbook-sheet rounded-lg p-9">
+            <h2 class="font-display text-4xl font-bold leading-[1.15] text-[#1b365d]">
+              Need help with ration, farmer relief, or a certificate?
+            </h2>
+            <p class="mt-4 text-base leading-relaxed text-[#3c5477]">
+              Odia, Hindi, or English — zero PDF scans needed.
+            </p>
+            <div class="mt-7 flex gap-3">
+              <div id="s2-cta" class="inline-flex items-center gap-2 rounded-md bg-[#b83a24] px-5 py-3 text-sm font-bold text-[#fffdf8]">
+                File a Grievance &rarr;
+              </div>
+              <div class="inline-flex items-center gap-2 rounded-md border-[1.5px] border-[#1b365d] bg-[#faf5e8] px-5 py-3 text-sm font-bold text-[#1b365d]">
+                Check Request Status
+              </div>
+            </div>
+            <div class="mt-8 grid grid-cols-3 gap-4 border-t border-[#c9bea8] pt-5 text-sm">
+              <div><div class="font-bold text-[#1b365d]">Ration &amp; PDS</div></div>
+              <div><div class="font-bold text-[#1b365d]">Farmer Relief</div></div>
+              <div><div class="font-bold text-[#1b365d]">Certificates</div></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SCENE 3: CITIZEN VOICE, 2G KEYPAD & CONSENT (6.0s - 11.5s) -->
+  <section id="scene-3" class="scene items-center justify-center">
+    <div class="ui-frame" style="transform: scale(1.16);">
+      <header class="border-b-2 border-[#1b365d] bg-[#b83a24] px-8 py-3.5 text-[#fffdf8]">
+        <div class="mx-auto flex max-w-5xl items-center justify-between">
+          <span class="font-display text-lg font-bold">SetuDesk</span>
+          <nav class="flex items-center gap-2 text-sm font-semibold">
+            <span class="px-3 py-1 text-[#fff4dc]">Home</span>
+            <span class="rounded-md bg-[#fffdf8] px-3 py-1 text-[#1b365d]">File Grievance</span>
+            <span class="px-3 py-1 text-[#fff4dc]">CSC Kiosk</span>
+          </nav>
+        </div>
+      </header>
+      <div class="px-8 py-8">
+        <div class="mx-auto max-w-xl space-y-4">
+          <div class="flex items-center justify-between">
+            <h2 class="font-display text-2xl font-bold text-[#1b365d]">Citizen Helpdesk</h2>
+            <div class="inline-flex rounded-md border-[1.5px] border-[#1b365d] bg-[#ede5d4] p-1 text-xs font-bold">
+              <span class="rounded bg-[#1b365d] px-3 py-1 text-[#fffdf8]">New Grievance</span>
+              <span class="px-3 py-1 text-[#1b365d]">Check Status</span>
+            </div>
+          </div>
+
+          <div id="s3-step1" class="passbook-sheet space-y-4 rounded-lg p-6">
+            <div class="flex items-center justify-between">
+              <div class="flex gap-1.5">
+                <span class="rounded border border-[#1b365d] bg-[#1b365d] px-2.5 py-1 text-xs font-bold text-[#fffdf8]">ଓଡ଼ିଆ</span>
+                <span class="rounded border border-[#c9bea8] bg-[#faf5e8] px-2.5 py-1 text-xs font-bold text-[#1b365d]">हिन्दी</span>
+                <span class="rounded border border-[#c9bea8] bg-[#faf5e8] px-2.5 py-1 text-xs font-bold text-[#1b365d]">English</span>
+              </div>
+              <span class="text-xs font-bold text-[#3c5477]">Asha Devi (Block-A)</span>
+            </div>
+            <div id="s3-voice-box">
+              <div id="s3-typed" class="min-h-[78px] rounded border-[1.5px] border-[#1b365d] bg-[#fffdf8] p-3 text-sm text-[#1b365d]"></div>
+            </div>
+            <div id="s3-keypad-box" style="display:none;" class="mx-auto max-w-xs space-y-2 rounded-xl border-2 border-[#1b365d] bg-[#162230] p-4 text-[#fffdf8]">
+              <div class="font-mono-code text-xs text-[#f7d154]">2G SMS / KEYPAD MODE</div>
+              <div class="grid grid-cols-3 gap-2 text-center text-xs font-bold">
+                <div class="rounded bg-[#f7d154] py-2 text-[#162230]">1 · Ration</div>
+                <div class="rounded bg-[#223347] py-2">2 · Farmer</div>
+                <div class="rounded bg-[#223347] py-2">3 · Cert</div>
+              </div>
+            </div>
+            <div id="s3-continue-btn" class="w-full rounded-md bg-[#b83a24] py-3 text-center text-sm font-bold text-[#fffdf8]">
+              Continue
+            </div>
+          </div>
+
+          <div id="s3-step2" style="display:none;" class="passbook-sheet space-y-4 rounded-lg p-6">
+            <h3 class="font-display text-xl font-bold text-[#1b365d]">Food &amp; Civil Supplies (Ration / PDS)</h3>
+            <div id="s3-consent-box" class="space-y-3 rounded border-2 border-dashed border-[#b83a24] bg-[#faf5e8] p-4">
+              <p class="text-sm text-[#1b365d]">Allow SetuDesk to verify PDS_STATUS once? Zero PDF uploads.</p>
+              <div id="s3-grant-btn" class="w-full rounded-md bg-[#1f6b4e] py-3 text-center text-sm font-bold text-[#fffdf8]">
+                Yes, Check Records &amp; Send
+              </div>
+            </div>
+            <div id="s3-verified-box" style="display:none;" class="space-y-2.5">
+              <div class="rounded border border-[#1f6b4e] bg-[#e6f3ed] p-3 text-xs font-bold text-[#17543d]">
+                &#10003; PDS Verified: Active PHH Card · Zero PDFs Uploaded
+              </div>
+              <div class="font-mono-code text-xs text-[#3c5477]">SMS: SetuDesk SD-2026-DEMO Verified. STOP to revoke.</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SCENE 4: OFFLINE CSC KIOSK & DEDUPLICATION (11.5s - 15.5s) -->
+  <section id="scene-4" class="scene items-center justify-center">
+    <div class="ui-frame" style="transform: scale(1.16);">
+      <header class="border-b-2 border-[#1b365d] bg-[#b83a24] px-8 py-3.5 text-[#fffdf8]">
+        <div class="mx-auto flex max-w-5xl items-center justify-between">
+          <span class="font-display text-lg font-bold">SetuDesk</span>
+          <nav class="flex items-center gap-2 text-sm font-semibold">
+            <span class="px-3 py-1 text-[#fff4dc]">Home</span>
+            <span class="px-3 py-1 text-[#fff4dc]">File Grievance</span>
+            <span class="rounded-md bg-[#fffdf8] px-3 py-1 text-[#1b365d]">CSC Kiosk</span>
+          </nav>
+        </div>
+      </header>
+      <div class="px-8 py-7">
+        <div class="mx-auto max-w-xl space-y-4">
+          <div class="flex items-center justify-between">
+            <h2 class="font-display text-2xl font-bold text-[#1b365d]">CSC Village Kiosk</h2>
+            <span id="s4-net-pill" class="rounded-md border-[1.5px] border-[#1f6b4e] bg-[#1f6b4e] px-3.5 py-1.5 text-xs font-bold text-[#fffdf8]">Online</span>
+          </div>
+          <div class="passbook-sheet space-y-3 rounded-lg p-6">
+            <div class="grid grid-cols-3 gap-2 text-center text-xs font-bold">
+              <div class="rounded border border-[#c9bea8] bg-[#faf5e8] p-2.5 text-[#1b365d]">Ration / PDS</div>
+              <div class="rounded border-[1.5px] border-[#b83a24] bg-[#fcedea] p-2.5 text-[#1b365d]">Farmer Relief</div>
+              <div class="rounded border border-[#c9bea8] bg-[#faf5e8] p-2.5 text-[#1b365d]">Certificate</div>
+            </div>
+            <div class="rounded border-[1.5px] border-[#1b365d] bg-[#fffdf8] p-3 text-sm text-[#1b365d]">
+              Kharif paddy crop loss due to flood.
+            </div>
+            <div id="s4-submit-btn" class="w-full rounded-md bg-[#b83a24] py-3 text-center text-sm font-bold text-[#fffdf8]">
+              Save Offline on This Device
+            </div>
+          </div>
+          <div id="s4-queue-card" style="display:none;" class="passbook-ledger space-y-2 rounded-lg p-4">
+            <div class="flex items-center justify-between">
+              <span id="s4-queue-title" class="text-sm font-bold text-[#1b365d]">Saved Offline (1 waiting)</span>
+              <span id="s4-sync-btn" class="rounded bg-[#1b365d] px-3 py-1.5 text-xs font-bold text-[#fffdf8]">Send Saved Requests</span>
+            </div>
+            <div id="s4-sync-ok" style="display:none;" class="text-xs font-bold text-[#1f6b4e]">
+              &#10003; Sent 1 new &middot; 0 duplicates
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SCENE 5: SEPARATE OFFICER ADMIN (15.5s - 18.0s) -->
+  <section id="scene-5" class="scene items-center justify-center">
+    <div class="ui-frame" style="transform: scale(1.12);">
+      <header class="border-b-2 border-[#0f1f36] bg-[#1b365d] px-8 py-3.5 text-[#fffdf8]">
+        <div class="mx-auto flex max-w-5xl items-center justify-between">
+          <div class="flex items-baseline gap-2.5">
+            <span class="font-display text-lg font-bold">SetuDesk</span>
+            <span class="rounded bg-[#fffdf8]/15 px-2 py-0.5 text-xs font-semibold text-[#fff4dc]">Officer Admin</span>
+          </div>
+          <span class="rounded-md border border-[#fffdf8]/35 px-3 py-1 text-xs font-semibold text-[#fff4dc]">&larr; Citizen Site</span>
+        </div>
+      </header>
+      <div class="px-8 py-7">
+        <h2 class="font-display mb-4 text-2xl font-bold text-[#1b365d]">Officer Approval Inbox</h2>
+        <div class="passbook-sheet grid grid-cols-12 overflow-hidden rounded-lg">
+          <div class="col-span-5 space-y-2 border-r-2 border-dashed border-[#1b365d] bg-[#faf5e8] p-4">
+            <div class="rounded border border-[#1b365d] bg-[#ede5d4] p-3">
+              <div class="flex items-center justify-between gap-2">
+                <span class="text-xs font-bold text-[#1b365d]">Asha Devi · SD-2026-DEMO</span>
+                <span id="s5-row-badge" class="passbook-stamp rounded border-[#1b365d] bg-[#e9eff6] px-2 py-0.5 text-xs font-bold text-[#1b365d]">OFFICER REVIEW</span>
+              </div>
+              <p class="mt-1 text-xs text-[#3c5477]">Ration quota denied at village dealer.</p>
+            </div>
+          </div>
+          <div class="col-span-7 space-y-3 bg-[#ede5d4]/60 p-5">
+            <div class="flex items-center justify-between border-b border-[#1b365d] pb-2">
+              <div class="font-display text-lg font-bold text-[#1b365d]">Food &amp; Civil Supplies (Ration / PDS)</div>
+              <span id="s5-detail-badge" class="passbook-stamp rounded border-[#1b365d] bg-[#e9eff6] px-2 py-0.5 text-xs font-bold text-[#1b365d]">OFFICER REVIEW</span>
+            </div>
+            <div class="rounded border border-[#1f6b4e] bg-[#e6f3ed] p-2.5 text-xs font-semibold text-[#17543d]">
+              &#10003; PDS Verified: Active PHH Card (Masked · Zero Raw Aadhaar)
+            </div>
+            <div class="flex gap-2">
+              <span id="s5-approve-btn" class="rounded bg-[#1b365d] px-3.5 py-2 text-xs font-bold text-[#fffdf8]">Approve &amp; Forward</span>
+              <span class="rounded bg-[#1f6b4e] px-3.5 py-2 text-xs font-bold text-[#fffdf8]">Mark Resolved</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SCENE 6: OUTRO (18.0s - 20.0s) -->
+  <section id="scene-6" class="scene flex-col items-center justify-center px-24 text-center">
+    <div id="s6-card" class="passbook-sheet max-w-4xl rounded-xl px-20 py-16">
+      <div class="mb-5 flex items-center justify-center gap-4">
+        <svg width="56" height="56" viewBox="0 0 36 36" fill="none">
+          <rect x="2" y="3" width="32" height="30" rx="3" fill="#fffdf8" stroke="#1b365d" stroke-width="2" />
+          <line x1="18" y1="5" x2="18" y2="31" stroke="#1b365d" stroke-width="1.5" stroke-dasharray="2.5 2.5" />
+          <circle cx="25" cy="18" r="4.5" stroke="#b83a24" stroke-width="1.75" />
+          <path d="M23.2 18L24.5 19.3L27 16.8" stroke="#1f6b4e" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" />
+        </svg>
+        <span class="font-display text-6xl font-bold text-[#1b365d]">SetuDesk</span>
+      </div>
+      <div class="mx-auto my-5 h-0.5 w-36 bg-[#b83a24]"></div>
+      <p class="font-display text-4xl font-bold text-[#1b365d]">Consent first. Zero lost requests.</p>
+      <p class="mt-4 font-mono-code text-base font-semibold tracking-wider text-[#3c5477]">ODIA · HINDI · ENGLISH</p>
+    </div>
+  </section>
+
+  <div id="dip-curtain" class="dip-curtain"></div>
+  <svg id="cursor" class="cursor-pointer-svg" width="30" height="34" viewBox="0 0 24 28" fill="none">
+    <path d="M2 2L9 24L12.8 15.2L21.5 12L2 2Z" fill="#1b365d" stroke="#fffdf8" stroke-width="2" stroke-linejoin="round" />
+  </svg>
+</div>
+
+<script>
+  function clamp(v, a, b) { return Math.max(a, Math.min(b, v)); }
+  function easeOut(x) { const c = clamp(x, 0, 1); return 1 - Math.pow(1 - c, 3); }
+  function easeInOut(x) { const c = clamp(x, 0, 1); return c < 0.5 ? 4*c*c*c : 1 - Math.pow(-2*c + 2, 3)/2; }
+  function moveCursor(x1, y1, x2, y2, p) { const k = easeInOut(p); return [x1 + (x2 - x1)*k, y1 + (y2 - y1)*k]; }
+  function centerOf(id, fx, fy) {
+    const el = document.getElementById(id);
+    if (!el) return [fx, fy];
+    const r = el.getBoundingClientRect();
+    return (r.width === 0 || r.height === 0) ? [fx, fy] : [r.left + r.width*0.5, r.top + r.height*0.55];
+  }
+
+  const SCENES = [
+    { id: "scene-1", start: 0.0, end: 2.5 },
+    { id: "scene-2", start: 2.5, end: 6.0 },
+    { id: "scene-3", start: 6.0, end: 11.5 },
+    { id: "scene-4", start: 11.5, end: 15.5 },
+    { id: "scene-5", start: 15.5, end: 18.0 },
+    { id: "scene-6", start: 18.0, end: 20.01 }
+  ];
+
+  window.__setTime = function(t) {
+    for (const s of SCENES) {
+      const el = document.getElementById(s.id);
+      if (t >= s.start && t < s.end) el.classList.add("active");
+      else el.classList.remove("active");
+    }
+
+    let dip = 0;
+    for (const cut of [2.5, 6.0, 11.5, 15.5, 18.0]) {
+      const d = Math.abs(t - cut);
+      if (d < 0.11) dip = Math.max(dip, 1 - d / 0.11);
+    }
+    document.getElementById("dip-curtain").style.opacity = dip.toFixed(3);
+
+    const cursor = document.getElementById("cursor");
+    cursor.style.display = "none";
+    let cx = 960, cy = 540, cScale = 1;
+
+    if (t < 2.5) {
+      const p1 = easeOut(t / 0.35);
+      const p2 = easeOut((t - 0.65) / 0.25);
+      document.getElementById("s1-card").style.opacity = clamp(p1, 0, 1);
+      document.getElementById("s1-card").style.transform = `translateY(${(1 - p1)*14}px)`;
+      const st = document.getElementById("s1-stamp");
+      st.style.opacity = clamp(p2, 0, 1);
+      st.style.transform = `scale(${1.14 - 0.14*p2})`;
+    }
+
+    if (t >= 2.5 && t < 6.0) {
+      const lt = t - 2.5;
+      cursor.style.display = "block";
+      const [tx, ty] = centerOf("s2-cta", 745, 595);
+      [cx, cy] = moveCursor(1280, 740, tx, ty, lt / 2.1);
+      if (lt >= 2.2 && lt <= 2.45) cScale = 0.86;
+      document.getElementById("s2-cta").style.background = lt >= 2.25 ? "#9c2f1c" : "#b83a24";
+    }
+
+    if (t >= 6.0 && t < 11.5) {
+      const lt = t - 6.0;
+      const msg = "Ration rice denied at village dealer.";
+      document.getElementById("s3-typed").textContent = msg.slice(0, Math.floor(clamp((lt - 0.3)/1.3, 0, 1)*msg.length));
+      const keypad = lt >= 1.8 && lt < 2.8;
+      document.getElementById("s3-voice-box").style.display = keypad ? "none" : "block";
+      document.getElementById("s3-keypad-box").style.display = keypad ? "block" : "none";
+      const step2 = lt >= 3.1;
+      document.getElementById("s3-step1").style.display = step2 ? "none" : "block";
+      document.getElementById("s3-step2").style.display = step2 ? "block" : "none";
+      const verified = lt >= 4.4;
+      document.getElementById("s3-consent-box").style.display = verified ? "none" : "block";
+      document.getElementById("s3-verified-box").style.display = verified ? "block" : "none";
+
+      cursor.style.display = "block";
+      if (!step2) {
+        const [bx, by] = centerOf("s3-continue-btn", 960, 700);
+        [cx, cy] = moveCursor(1200, 740, bx, by, (lt - 2.2)/0.7);
+        if (lt >= 2.95 && lt <= 3.1) cScale = 0.86;
+      } else if (!verified) {
+        const [gx, gy] = centerOf("s3-grant-btn", 960, 640);
+        [cx, cy] = moveCursor(960, 700, gx, gy, (lt - 3.3)/0.9);
+        if (lt >= 4.25 && lt <= 4.45) cScale = 0.86;
+      } else {
+        cx = 1120; cy = 650;
+      }
+    }
+
+    if (t >= 11.5 && t < 15.5) {
+      const lt = t - 11.5;
+      const offlineOn = lt >= 0.8 && lt < 2.7;
+      const pill = document.getElementById("s4-net-pill");
+      pill.textContent = offlineOn ? "Offline Mode" : "Online";
+      pill.style.background = offlineOn ? "#b83a24" : "#1f6b4e";
+      pill.style.borderColor = offlineOn ? "#9f1239" : "#1f6b4e";
+
+      const showQ = lt >= 1.9;
+      document.getElementById("s4-queue-card").style.display = showQ ? "block" : "none";
+      const synced = lt >= 3.4;
+      document.getElementById("s4-queue-title").textContent = synced ? "Saved Offline (0 waiting)" : "Saved Offline (1 waiting)";
+      document.getElementById("s4-sync-btn").style.display = synced ? "none" : "inline-block";
+      document.getElementById("s4-sync-ok").style.display = synced ? "block" : "none";
+
+      const [px, py] = centerOf("s4-net-pill", 1215, 290);
+      const [sx, sy] = centerOf("s4-submit-btn", 960, 565);
+      const [syx, syy] = centerOf("s4-sync-btn", 1185, 680);
+      cursor.style.display = "block";
+      if (lt < 0.8) [cx, cy] = moveCursor(1100, 520, px, py, lt/0.65);
+      else if (lt < 1.9) [cx, cy] = moveCursor(px, py, sx, sy, (lt - 0.9)/0.8);
+      else if (lt < 2.7) [cx, cy] = moveCursor(sx, sy, px, py, (lt - 2.0)/0.6);
+      else if (!synced) [cx, cy] = moveCursor(px, py, syx, syy, (lt - 2.8)/0.55);
+      else { cx = syx; cy = syy; }
+    }
+
+    if (t >= 15.5 && t < 18.0) {
+      const lt = t - 15.5;
+      const approved = lt >= 1.4;
+      const txt = approved ? "APPROVED ROUTED" : "OFFICER REVIEW";
+      const bg = approved ? "#e6f3ed" : "#e9eff6";
+      const fg = approved ? "#17543d" : "#1b365d";
+      const br = approved ? "#1f6b4e" : "#1b365d";
+      for (const bid of ["s5-row-badge", "s5-detail-badge"]) {
+        const b = document.getElementById(bid);
+        b.textContent = txt; b.style.background = bg; b.style.color = fg; b.style.borderColor = br;
+      }
+      const [ax, ay] = centerOf("s5-approve-btn", 965, 625);
+      cursor.style.display = "block";
+      [cx, cy] = moveCursor(640, 480, ax, ay, (lt - 0.3)/0.95);
+      if (lt >= 1.25 && lt <= 1.45) cScale = 0.86;
+    }
+
+    if (t >= 18.0) {
+      const p = easeOut((t - 18.0)/0.35);
+      document.getElementById("s6-card").style.opacity = clamp(p, 0, 1);
+      document.getElementById("s6-card").style.transform = `translateY(${(1 - p)*12}px)`;
+    }
+
+    if (dip > 0.3) cursor.style.display = "none";
+    cursor.style.left = `${cx}px`;
+    cursor.style.top = `${cy}px`;
+    cursor.style.transform = `scale(${cScale})`;
+  };
+</script>
+</body>
+</html>

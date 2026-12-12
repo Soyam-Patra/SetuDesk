@@ -1,0 +1,182 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-12T21:57:00+05:30",
+  "title": "Design System: SetuDesk",
+  "extensions": {
+    "colorMeta": {
+      "paper-ground": {
+        "role": "neutral",
+        "displayName": "Paper Ground",
+        "canonical": "#f6f1e6",
+        "tonalRamp": ["#2d271c", "#4c4333", "#6d614d", "#90826b", "#b4a68e", "#d5cab4", "#ebe3d2", "#f6f1e6"]
+      },
+      "paper-sheet": {
+        "role": "neutral",
+        "displayName": "Paper Sheet",
+        "canonical": "#fffdf8",
+        "tonalRamp": ["#2d2b25", "#4c4940", "#6e6a5e", "#918c7e", "#b5b0a1", "#d6d1c3", "#eeeae0", "#fffdf8"]
+      },
+      "paper-ledger": {
+        "role": "neutral",
+        "displayName": "Paper Ledger",
+        "canonical": "#ede5d4",
+        "tonalRamp": ["#2c261b", "#4a402f", "#6a5c45", "#8c7b60", "#b09e80", "#d1c3aa", "#e4dac6", "#ede5d4"]
+      },
+      "paper-slip": {
+        "role": "neutral",
+        "displayName": "Paper Slip",
+        "canonical": "#faf5e8",
+        "tonalRamp": ["#2d281d", "#4c4434", "#6c614d", "#8e8169", "#b2a48c", "#d3c8b2", "#eae2d0", "#faf5e8"]
+      },
+      "ink-carbon": {
+        "role": "secondary",
+        "displayName": "Ink Carbon",
+        "canonical": "#1b365d",
+        "tonalRamp": ["#0f1f36", "#1b365d", "#2c4c7a", "#436696", "#6183b2", "#88a4cb", "#b8cbe4", "#e3ecf7"]
+      },
+      "ink-muted": {
+        "role": "neutral",
+        "displayName": "Ink Muted",
+        "canonical": "#3c5477",
+        "tonalRamp": ["#192536", "#2b3e59", "#3c5477", "#536d91", "#708aad", "#93a9c6", "#bacae0", "#e2eaf4"]
+      },
+      "rule-hairline": {
+        "role": "neutral",
+        "displayName": "Rule Hairline",
+        "canonical": "#c9bea8",
+        "tonalRamp": ["#2a251d", "#484033", "#675c4b", "#877a66", "#a89b86", "#c9bea8", "#dfd7c6", "#f2eee4"]
+      },
+      "stamp-vermilion": {
+        "role": "primary",
+        "displayName": "Stamp Vermilion",
+        "canonical": "#b83a24",
+        "tonalRamp": ["#4c160d", "#742315", "#9c2f1c", "#b83a24", "#d15842", "#e3816f", "#f2b4a9", "#fcedea"]
+      },
+      "stamp-vermilion-hover": {
+        "role": "primary",
+        "displayName": "Stamp Vermilion Hover",
+        "canonical": "#9c2f1c",
+        "tonalRamp": ["#45130a", "#6d2013", "#9c2f1c", "#b83a24", "#d05944", "#e28473", "#f1b6ab", "#fceeed"]
+      },
+      "stamp-green": {
+        "role": "tertiary",
+        "displayName": "Stamp Green",
+        "canonical": "#1f6b4e",
+        "tonalRamp": ["#0d2d20", "#17543d", "#1f6b4e", "#2d8764", "#4aa381", "#76bfa3", "#addacc", "#e6f3ed"]
+      },
+      "stamp-amber": {
+        "role": "tertiary",
+        "displayName": "Stamp Amber",
+        "canonical": "#9a5b13",
+        "tonalRamp": ["#3f2406", "#6b3e0b", "#9a5b13", "#ba7422", "#d49446", "#e5b67a", "#f2d6b0", "#faf2de"]
+      }
+    },
+    "typographyMeta": {
+      "display": { "displayName": "Display", "purpose": "Passbook spread and page headings." },
+      "headline": { "displayName": "Headline", "purpose": "Ledger headers and safeguard section titles." },
+      "body": { "displayName": "Body", "purpose": "Citizen copy, consent prompts, and UI prose." },
+      "label": { "displayName": "Label", "purpose": "Buttons, navigation items, and form labels." },
+      "mono": { "displayName": "Mono", "purpose": "Ticket IDs, SMS receipts, UUIDs, and verification stamps." }
+    },
+    "shadows": [
+      {
+        "name": "sheet-lift",
+        "value": "0 3px 10px rgba(27, 54, 93, 0.07)",
+        "purpose": "Subtle elevation on outer passbook spread sheets."
+      }
+    ],
+    "motion": [
+      {
+        "name": "stamp-settle",
+        "value": "180ms cubic-bezier(0.16, 1, 0.3, 1)",
+        "purpose": "State transitions on stamps, tabs, and primary actions."
+      }
+    ],
+    "breakpoints": [
+      { "name": "sm", "value": "640px" },
+      { "name": "md", "value": "768px" },
+      { "name": "lg", "value": "1024px" }
+    ]
+  },
+  "components": [
+    {
+      "name": "Primary Vermilion Button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "Main citizen submission and primary entry CTA.",
+      "html": "<button class=\"ds-btn-primary\" type=\"button\">File Citizen Grievance</button>",
+      "css": ".ds-btn-primary { background: #b83a24; color: #fffdf8; border: 1.5px solid #b83a24; border-radius: 6px; padding: 10px 16px; font-family: 'Public Sans', sans-serif; font-size: 14px; font-weight: 700; cursor: pointer; transition: background-color 180ms cubic-bezier(0.16, 1, 0.3, 1); } .ds-btn-primary:hover { background: #9c2f1c; border-color: #9c2f1c; } .ds-btn-primary:focus-visible { outline: 2px solid #b83a24; outline-offset: 2px; } .ds-btn-primary:active { transform: translateY(1px); }"
+    },
+    {
+      "name": "Secondary Passbook Button",
+      "kind": "button",
+      "refersTo": "button-secondary",
+      "description": "Secondary navigation and CSC kiosk actions.",
+      "html": "<button class=\"ds-btn-secondary\" type=\"button\">CSC Offline Kiosk</button>",
+      "css": ".ds-btn-secondary { background: #faf5e8; color: #1b365d; border: 1.5px solid #1b365d; border-radius: 6px; padding: 10px 14px; font-family: 'Public Sans', sans-serif; font-size: 14px; font-weight: 700; cursor: pointer; transition: background-color 180ms ease; } .ds-btn-secondary:hover { background: #ede5d4; } .ds-btn-secondary:focus-visible { outline: 2px solid #b83a24; outline-offset: 2px; }"
+    },
+    {
+      "name": "Passbook Stamp Badge",
+      "kind": "chip",
+      "refersTo": "stamp-badge",
+      "description": "Semantic status stamp for consent, review, and routing states.",
+      "html": "<span class=\"ds-stamp\">APPROVED ROUTED</span>",
+      "css": ".ds-stamp { display: inline-block; background: #e6f3ed; color: #17543d; border: 1.5px solid #1f6b4e; border-radius: 4px; padding: 2px 8px; font-family: 'Spline Sans Mono', monospace; font-size: 10px; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; }"
+    },
+    {
+      "name": "Passbook Navigation Tab",
+      "kind": "nav",
+      "description": "Top vermilion header navigation tab with inverted cream active state.",
+      "html": "<nav class=\"ds-nav\"><a class=\"ds-nav-link ds-active\" href=\"#\">Passbook Hub</a><a class=\"ds-nav-link\" href=\"#\">Citizen Desk</a></nav>",
+      "css": ".ds-nav { display: flex; gap: 6px; background: #b83a24; padding: 8px 12px; border-bottom: 2px solid #1b365d; } .ds-nav-link { padding: 6px 12px; border-radius: 6px; font-family: 'Public Sans', sans-serif; font-size: 13px; font-weight: 600; color: #fff4dc; text-decoration: none; } .ds-nav-link:hover { background: #9c2f1c; color: #fffdf8; } .ds-nav-link.ds-active { background: #fffdf8; color: #1b365d; }"
+    },
+    {
+      "name": "Ruled Grievance Input",
+      "kind": "input",
+      "refersTo": "input-field",
+      "description": "Carbon-bordered form field with vermilion caret and focus outline.",
+      "html": "<input class=\"ds-input\" type=\"text\" value=\"CIT-101 · Ramesh Nayak\" />",
+      "css": ".ds-input { width: 100%; background: #fffdf8; color: #1b365d; border: 1.5px solid #1b365d; border-radius: 4px; padding: 8px 12px; font-family: 'Public Sans', sans-serif; font-size: 14px; caret-color: #b83a24; } .ds-input:focus-visible { outline: 2px solid #b83a24; outline-offset: 2px; }"
+    },
+    {
+      "name": "Passbook Ledger Row",
+      "kind": "card",
+      "refersTo": "passbook-sheet",
+      "description": "Two-page passbook ledger entry with masked metadata and status stamp.",
+      "html": "<div class=\"ds-sheet\"><div class=\"ds-row\"><div><div class=\"ds-id\">SD-2026-1001 · Lakshmi Devi</div><div class=\"ds-meta\">Agriculture &amp; Farmer Welfare · Cuttack</div></div><span class=\"ds-stamp\">OFFICER REVIEW</span></div></div>",
+      "css": ".ds-sheet { background: #ede5d4; border: 1.5px solid #1b365d; border-radius: 8px; padding: 12px 16px; } .ds-row { display: flex; justify-content: space-between; align-items: flex-start; gap: 12px; } .ds-id { font-family: 'Public Sans', sans-serif; font-size: 13px; font-weight: 700; color: #1b365d; } .ds-meta { font-family: 'Public Sans', sans-serif; font-size: 12px; color: #3c5477; margin-top: 2px; } .ds-stamp { background: #e9eff6; color: #1b365d; border: 1.5px solid #1b365d; border-radius: 4px; padding: 2px 8px; font-family: 'Spline Sans Mono', monospace; font-size: 10px; font-weight: 700; }"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Post Passbook",
+    "overview": "SetuDesk organizes multilingual public-service intake, zero-paperwork eligibility checks, offline CSC synchronization, and Block Officer approvals inside the visual grammar of an Indian neighborhood post-office passbook and stamped counter register. Every screen replaces sterile white SaaS card grids and dark neon AI tropes with warm rag-stock paper, crisp carbon-blue ink ruling, and vermilion or forest-green verification stamps.",
+    "keyCharacteristics": [
+      "Warm cream rag-paper grounds (#f6f1e6 and #fffdf8) paired with a deeper ledger folio (#ede5d4).",
+      "Two-page passbook spreads divided by a dashed 2px carbon-blue spine on desktop.",
+      "Strict semantic stamp hierarchy reserving India-Post vermilion (#b83a24) for primary submissions, consent gates, and critical failure controls.",
+      "Self-hosted variable fonts (Bitter, Public Sans, Spline Sans Mono) with Oriya and Devanagari fallbacks."
+    ],
+    "rules": [
+      {
+        "name": "The Tinted Ink Rule",
+        "body": "Secondary prose and metadata on cream stocks must stay tinted from Ink Carbon (#3c5477) so contrast remains above 4.5:1 without introducing cold gray.",
+        "section": "colors"
+      },
+      {
+        "name": "The Vermilion Reservation Rule",
+        "body": "Stamp Vermilion (#b83a24) is reserved for the header band, primary CTAs, DPDP consent slips, and active failure states—never decorative backgrounds.",
+        "section": "colors"
+      }
+    ],
+    "dos": [
+      "Do keep all ticket numbers, character counts, and cost metrics in tabular-nums (Spline Sans Mono or Public Sans).",
+      "Do separate distinct workflow stages with horizontal hairline rules (#c9bea8) or the dashed passbook spine (#1b365d) instead of nesting cards inside cards.",
+      "Do preserve high-contrast dark mode (#0d1826 ground with #f7d154 accents) exclusively for the CSC Assisted accessibility toggle."
+    ],
+    "donts": [
+      "Don't place small uppercase eyebrow/kicker labels above page headings.",
+      "Don't use neutral grays, gradient text, decorative backdrop blurs, or one-sided accent stripes (border-l-4) on rounded boxes.",
+      "Don't expose raw PII fields in Officer views; always display masked green verification stamps."
+    ]
+  }
+}
